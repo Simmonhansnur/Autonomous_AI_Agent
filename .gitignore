@@ -1,0 +1,9 @@
+__pycache__/
+.env
+token.json
+chroma_data/
+project.md
+skills.md
+tasks.md
+logs/
+*.pyc
